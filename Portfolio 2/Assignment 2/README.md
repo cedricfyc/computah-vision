@@ -94,17 +94,17 @@ The following metrics will be used to measure the performance of the different m
 
 The following metrics may also be considered in order to solve task 3:
 
-|          Additional metric         	|        Unit        	|                                Why it matters                               	|   	|   	|
-|:----------------------------------:	|:------------------:	|:---------------------------------------------------------------------------:	|---	|---	|
-| Peak process RAM                   	| MB                 	| Measures total memory consumed during inference, including runtime overhead 	|   	|   	|
-| Peak accelerator memory            	| MB                 	| Measures GPU/NPU memory consumption, if applicable                          	|   	|   	|
-| Model storage after export         	| MB                 	| Measures actual deployment artifact size, not training checkpoint size      	|   	|   	|
-| Supported numerical precision      	| FP32 / FP16 / INT8 	| Determines whether hardware efficiently executes model precision            	|   	|   	|
-| Actual inference latency (batch 1) 	| ms                 	| Determines whether single-image inference meets 50 ms target                	|   	|   	|
-| P95 inference latency              	| ms                 	| Measures slower inference cases and latency consistency                     	|   	|   	|
-| Warm-up latency                    	| ms                 	| Helps distinguish initial runtime overhead from steady-state performance    	|   	|   	|
-| Hardware utilization               	| %                  	| Helps identify whether compute resources are being efficiently used         	|   	|   	|
-| Model loading time                 	| seconds            	| Indicates deployment initialization overhead                                	|   	|   	|
+|          Additional metric         	|        Unit        	|                                Why it matters                               	|
+|:----------------------------------:	|:------------------:	|:---------------------------------------------------------------------------:	|
+| Peak process RAM                   	| MB                 	| Measures total memory consumed during inference, including runtime overhead 	|
+| Peak accelerator memory            	| MB                 	| Measures GPU/NPU memory consumption, if applicable                          	|
+| Model storage after export         	| MB                 	| Measures actual deployment artifact size, not training checkpoint size      	|
+| Supported numerical precision      	| FP32 / FP16 / INT8 	| Determines whether hardware efficiently executes model precision            	|
+| Actual inference latency (batch 1) 	| ms                 	| Determines whether single-image inference meets 50 ms target                	|
+| P95 inference latency              	| ms                 	| Measures slower inference cases and latency consistency                     	|
+| Warm-up latency                    	| ms                 	| Helps distinguish initial runtime overhead from steady-state performance    	|
+| Hardware utilization               	| %                  	| Helps identify whether compute resources are being efficiently used         	|
+| Model loading time                 	| seconds            	| Indicates deployment initialization overhead                                	|
 
 
 ---
