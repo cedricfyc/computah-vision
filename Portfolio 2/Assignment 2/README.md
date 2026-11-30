@@ -116,7 +116,7 @@ This table will be used to track the performance of the given compressed models.
 
 | ID  | Accuracy (%) | Macro-F1 (%) | Parameters (M) | Model Size (MB) | FLOPs (G) | Latency B=1 (ms) | Throughput B=1 (img/s) | Peak RAM (MB) | Peak Accelerator Memory (MB) | Precision |
 |-----|--------------|--------------|----------------|----------------|-----------|------------------|------------------------|---------------|------------------------------|-----------|
-| C0  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | FP32      |
+| C0  | 98.44            | —            | —              | 42.73              | —         | 61.0                | —                      | —             | —                            | FP32      |
 | C1  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | —         |
 | C2  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | —         |
 | C3  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | —         |
@@ -124,7 +124,7 @@ This table will be used to track the performance of the given compressed models.
 | C5  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | —         |
 | C6  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | FP16      |
 | C7  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | INT8      |
-| C8  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | INT8      |
+| C8  | 98.12            | —            | —              | 10.79              | —         | 26.3                | —                      | —             | —                            | INT8      |
 | C9  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | FP32      |
 | C10 | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | FP32      |
 | C11 | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | INT8      |
