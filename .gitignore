@@ -181,5 +181,6 @@ cython_debug/
 .cursorindexingignore
 /GarbageDataset
 GarbageDataset.zip
-*.zip
 Individual Datasets/
+/Portfolio 2/Common/Exercise_2/data
+/Portfolio 2/Common/Exercise_2/EuroSAT_split
