@@ -1,0 +1,42 @@
+{
+  "model_file": "shufflenet-v2-x0-5-distilled_INT8_static_PTQ.pt",
+  "architecture": "shufflenet-v2-x0-5-distilled_INT8_static_PTQ.pt",
+  "format": "TorchScript (torch.jit.trace) of an FX static-INT8 model",
+  "quantization_backend": "onednn",
+  "classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "image_size": 224,
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "calibration": {
+    "images": 1000,
+    "per_class": 100,
+    "seed": 42
+  },
+  "metrics": {
+    "fp32_test_accuracy": 98.14814925193787,
+    "int8_test_accuracy": 95.08641958236694,
+    "int8_reloaded_test_accuracy": 95.08641958236694,
+    "fp32_int8_prediction_agreement": 95.65432071685791
+  }
+}
