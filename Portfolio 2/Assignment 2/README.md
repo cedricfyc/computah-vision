@@ -114,25 +114,24 @@ The following metrics may also be considered in order to solve task 3:
 This table will be used to track the performance of the given compressed models. Every compressed model must be evaluated on exactly same held-out test dataset as original ResNet model.
 
 
-| ID  | Accuracy (%) | Macro-F1 (%) | Parameters (M) | Model Size (MB) | FLOPs (G) | Latency B=1 (ms) | Throughput B=1 (img/s) | Peak RAM (MB) | Peak Accelerator Memory (MB) | Precision |
-|-----|--------------|--------------|----------------|----------------|-----------|------------------|------------------------|---------------|------------------------------|-----------|
-| C0  | 98.44            | —            | —              | 42.73              | —         | 61.0                | —                      | —             | —                            | FP32      |
-| C1  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | —         |
-| C2  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | —         |
-| C3  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | —         |
-| C4  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | —         |
-| C5  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | —         |
-| C6  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | FP16      |
-| C7  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | INT8      |
-| C8  | 98.12            | —            | —              | 10.79              | —         | 26.3                | —                      | —             | —                            | INT8      |
-| C9  | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | FP32      |
-| C10 | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | FP32      |
-| C11 | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | INT8      |
-| C12 | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | INT8      |
-| C13 | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | INT8      |
-| C14 | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | INT8      |
-| C15 | —            | —            | —              | —              | —         | —                | —                      | —             | —                            | FP32      |
-
+| ID | Accuracy (%) | Macro-F1 (%) | Parameters (M) | Model Size (MB) | FLOPs (G) | Latency B=1 (ms) | Throughput B=1 (img/s) | Peak RAM (MB) | Peak Accelerator Memory (MB) | Precision |
+|---|---|---|---|---|---|---|---|---|---|---|
+| C0 | 98.44 | 98.40 | 11.182 | 42.84 | 3.63 | 41.505 | 23.9 | 550 | N/A (CPU) | FP32 |
+| C1 | — | — | — | — | — | — | — | — | — | — |
+| C2 | — | — | — | — | — | — | — | — | — | — |
+| C3 | — | — | — | — | — | — | — | — | — | — |
+| C4 | — | — | — | — | — | — | — | — | — | — |
+| C5 | — | — | — | — | — | — | — | — | — | — |
+| C6 | — | — | — | — | — | — | — | — | — | FP16 |
+| C7 | — | — | — | — | — | — | — | — | — | INT8 |
+| C8 | 98.12 | 98.08 | 11.182 | 10.87 | 3.63 | 16.967 | 58.8 | 550 | N/A (CPU) | INT8 (static PTQ, W8A8) |
+| C9 | — | — | — | — | — | — | — | — | — | FP32 |
+| C10 | — | — | — | — | — | — | — | — | — | FP32 |
+| C11 | — | — | — | — | — | — | — | — | — | INT8 |
+| C12 | — | — | — | — | — | — | — | — | — | INT8 |
+| C13 | — | — | — | — | — | — | — | — | — | INT8 |
+| C14 | — | — | — | — | — | — | — | — | — | INT8 |
+| C15 | — | — | — | — | — | — | — | — | — | FP32 |
 
 ---
 
