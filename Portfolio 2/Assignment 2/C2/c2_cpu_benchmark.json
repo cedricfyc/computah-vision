@@ -1,0 +1,7 @@
+{
+  "Latency B=1 (ms)": 25.016,
+  "Throughput B=1 (img/s)": 39.5,
+  "Peak RAM (MB)": 1652,
+  "Peak Accelerator Memory (MB)": "N/A (CPU)",
+  "Precision": "FP32"
+}
