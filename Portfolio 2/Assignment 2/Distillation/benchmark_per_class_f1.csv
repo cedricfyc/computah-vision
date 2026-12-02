@@ -1,0 +1,11 @@
+class (F1 %),mobilenet_v3_small_distilled,shufflenet_v2_x0_5_distilled,squeezenet1_1_distilled,shufflenet_v2_x0_5_distilled - mobilenet_v3_small_distilled,squeezenet1_1_distilled - mobilenet_v3_small_distilled
+AnnualCrop,97.7636,97.8587,97.7492,0.0951,-0.0144
+Forest,98.9876,98.6456,98.5244,-0.342,-0.4632
+HerbaceousVegetation,98.9107,97.5027,97.0556,-1.408,-1.8551
+Highway,98.6094,98.2323,97.7041,-0.377,-0.9053
+Industrial,98.9305,98.9333,98.6595,0.0029,-0.271
+Pasture,97.9866,97.3064,96.1983,-0.6802,-1.7882
+PermanentCrop,97.4768,95.894,96.3158,-1.5827,-1.161
+Residential,99.4475,99.4475,98.8987,0.0,-0.5488
+River,98.2597,98.1333,97.5936,-0.1264,-0.6661
+SeaLake,99.5086,99.139,98.533,-0.3696,-0.9756
