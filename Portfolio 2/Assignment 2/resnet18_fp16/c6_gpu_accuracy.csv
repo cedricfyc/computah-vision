@@ -1,0 +1,2 @@
+ID,Precision,Accuracy (%),Macro-F1 (%),Test loss,Test images,Evaluation batch size,GPU
+C6,FP16,98.44,98.4,0.048344,4050,32,Tesla T4
