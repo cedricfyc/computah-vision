@@ -117,17 +117,6 @@ This table will be used to track the performance of the given compressed models.
 | ID                                       | Accuracy (%) | Macro-F1 (%) | Parameters (M) | Model Size (MB) | FLOPs (G) | Latency B=1 (ms) | Throughput B=1 (img/s) | Peak RAM (MB) | Peak Accelerator Memory (MB) | Precision               |
 | ---------------------------------------- | ------------ | ------------ | -------------- | --------------- | --------- | ---------------- | ---------------------- | ------------- | ---------------------------- | ----------------------- |
 | resnet18                                 | 98.44        | 98.40        | 11.182         | 42.84           | 3.63      | 41.505           | 23.9                   | 550           | N/A (CPU)                    | FP32                    |
-| C1                                       | —            | —            | —              | —               | —         | —                | —                      | —             | —                            | —                       |                      |
-| C3                                       | —            | —            | —              | —               | —         | —                | —                      | —             | —                            | —                       |
-| C4                                       | —            | —            | —              | —               | —         | —                | —                      | —             | —                            | —                       |
-| C5                                       | —            | —            | —              | —               | —         | —                | —                      | —             | —                            | —                       |
-| C6                                       | —            | —            | —              | —               | —         | —                | —                      | —             | —                            | FP16                    |
-| C7                                       | —            | —            | —              | —               | —         | —                | —                      | —             | —                            | INT8                    |
-| C9                                       | —            | —            | —              | —               | —         | —                | —                      | —             | —                            | FP32                    |
-| C11                                      | —            | —            | —              | —               | —         | —                | —                      | —             | —                            | INT8                    |
-| C12                                      | —            | —            | —              | —               | —         | —                | —                      | —             | —                            | INT8                    |
-| C13                                      | —            | —            | —              | —               | —         | —                | —                      | —             | —                            | INT8                    |
-| C15                                      | —            | —            | —              | —               | —         | —                | —                      | —             | —                            | FP32                    |
 | mobilenet_v3_small_distilled             | 98.62        | 98.59        | 1.528          | 6.30            | 0.11      | 9.499            | 102.3                  | 418           | N/A (CPU)                    | FP32                    |
 | shufflenet_v2_x0_5_distilled             | 98.15        | 98.11        | 0.352          | 1.84            | 0.08      | 8.425            | 116.9                  | 418           | N/A (CPU)                    | FP32                    |
 | squeezenet1_1_distilled                  | 97.78        | 97.72        | 0.728          | 2.92            | 0.785     | 9.040            | 109.4                  | 418           | N/A (CPU)                    | FP32                    |
@@ -135,6 +124,10 @@ This table will be used to track the performance of the given compressed models.
 | shufflenet_v2_x0_5_distilled_INT8_static | 95.09        | 94.97        | 0.352          | 0.76            | 0.08      | 5.305            | 181.9                  | 419           | N/A (CPU)                    | INT8 (static PTQ, W8A8) |
 | squeezenet1_1_distilled_INT8_static      | 95.70        | 95.67        | 0.728          | 0.90            | 0.785     | 4.173            | 236.4                  | 419           | N/A (CPU)                    | INT8 (static PTQ, W8A8) |
 | resnet18_spruned20_ft                    | 98.44        | 98.41        | 8.99           | 34.48           | 2.95      | 28.7             | 34.2                   | 551.3         | N/A (CPU)                    | FP32                    |
+| shufflenet-v2-x0-5-distilled_pr50_INT8_s | 90.20 | 89.93 | 0.289 | 0.69 | 0.06 | 4.493 | 212.6 | 421 | N/A (CPU) | INT8 |
+| shufflenet_v2_x0_5_distilled_pr50 | 96.64 | 96.59 | 0.289 | 1.32 | 0.06 | 9.416 | 102.2 | 421 | N/A (CPU) | FP32 |
+| shufflenet_v2_x0_5_distilled_pr20 | 96.99 | 96.91 | 0.327 | 1.48 | 0.07 | 9.325 | 102.3 | 421 | N/A (CPU) | FP32 |
+| shufflenet-v2-x0-5-distilled_pr20_INT8_s | 91.41 | 90.97 | 0.327 | 0.74 | 0.07 | 3.297 | 293.2 | 420 | N/A (CPU) | INT8 |
 
 ---
 

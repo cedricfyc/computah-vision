@@ -1,0 +1,7 @@
+Metric,FP32,INT8,Difference
+Validation accuracy (%),96.8642,90.4444,-6.4198
+Test accuracy (%),96.642,90.1728,-6.4691
+Test loss,0.0924,0.3608,0.2684
+Model size (MB),1.2265,0.4408,-0.7856
+"Latency, batch 1 (ms)",10.5637,24.4157,13.852
+"Latency, batch 64 (ms)",345.1305,116.49,-228.6405

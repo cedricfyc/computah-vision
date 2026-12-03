@@ -1,0 +1,11 @@
+class (F1 %),shufflenet-v2-x0-5-distilled_pr20_INT8_s
+AnnualCrop,89.8696
+Forest,97.5169
+HerbaceousVegetation,90.69
+Highway,94.1772
+Industrial,91.3793
+Pasture,86.2573
+PermanentCrop,75.7862
+Residential,94.7491
+River,92.396
+SeaLake,96.8599
