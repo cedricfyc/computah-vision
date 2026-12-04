@@ -128,6 +128,10 @@ This table will be used to track the performance of the given compressed models.
 | shufflenet_v2_x0_5_distilled_pr50 | 96.64 | 96.59 | 0.289 | 1.32 | 0.06 | 9.416 | 102.2 | 421 | N/A (CPU) | FP32 |
 | shufflenet_v2_x0_5_distilled_pr20 | 96.99 | 96.91 | 0.327 | 1.48 | 0.07 | 9.325 | 102.3 | 421 | N/A (CPU) | FP32 |
 | shufflenet-v2-x0-5-distilled_pr20_INT8_s | 91.41 | 90.97 | 0.327 | 0.74 | 0.07 | 3.297 | 293.2 | 420 | N/A (CPU) | INT8 |
+| shufflenet_v2_x0_5_distilled_pr20_FP16_s | 96.99        | 96.91        | 0.327          | 0.84            | 0.07      | 16.25            | 61.179                 | 539.3         | N/A (CPU)                    | FP16      |
+| shufflenet_v2_x0_5_distilled_pr40_FP16_s | 96.74        | 96.71        | 0.302          | 0.79            | 0.06      | 17.17            | 56.715                 | 539.3         | N/A (CPU)                    | FP16      |
+| shufflenet_v2_x0_5_distilled_pr50_FP16_s | 96.67        | 96.61        | 0.289          | 0.76            | 0.06      | 19.62            | 50.737                 | 539.0         | N/A (CPU)                    | FP16      |
+| shufflenet_v2_x0_5_distilled_pr60_FP16_s | 94.62        | 94.50        | 0.276          | 0.74            | 0.05      | 20.77            | 48.077                 | 539.2         | N/A (CPU)                    | FP16      |
 
 ---
 
