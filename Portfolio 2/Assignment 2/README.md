@@ -26,7 +26,7 @@ This table will be used to track the performance of the given compressed models.
 | shufflenet_v2_x0_5_distilled_pr40_FP16_s | 96,74 | 96,71 | 0,302 | 0,79 | 0,060 | 17,170 | 56,715 | 539,3 | FP16 | shufflenet_v2_x0_5 |
 | shufflenet_v2_x0_5_distilled_pr50_FP16_s | 96,67 | 96,61 | 0,289 | 0,76 | 0,060 | 19,620 | 50,737 | 539,0 | FP16 | shufflenet_v2_x0_5 |
 | shufflenet_v2_x0_5_distilled_pr50 | 96,64 | 96,59 | 0,289 | 1,32 | 0,060 | 9,416 | 102,2 | 421,0 | FP32 | shufflenet_v2_x0_5 |
-| max78000_eurosat_int8 | 95,88 | 95,84 | 0,303 | 0,35 | 0,0724 GOP | 6,247 | 155,89 | Unmeasured | INT8 | ai85nascifarnet |
+| max78000_int8_distilled | 95,88 | 95,84 | 0,303 | 0,35 | 0,0724 | 6,247 | 155,89 | Unmeasured | INT8 | ai85nascifarnet |
 | squeezenet1_1_distilled_INT8_static | 95,70 | 95,67 | 0,728 | 0,90 | 0,785 | 4,173 | 236,4 | 419,0 | INT8 static | squeezenet1_1 |
 | shufflenet_v2_x0_5_distilled_INT8_static | 95,09 | 94,97 | 0,352 | 0,76 | 0,080 | 5,305 | 181,9 | 419,0 | INT8 static | shufflenet_v2_x0_5 |
 | shufflenet_v2_x0_5_distilled_pr60_FP16_s | 94,62 | 94,50 | 0,276 | 0,74 | 0,050 | 20,770 | 48,077 | 539,2 | FP16 | shufflenet_v2_x0_5 |
@@ -34,7 +34,7 @@ This table will be used to track the performance of the given compressed models.
 | shufflenet-v2-x0-5-distilled_pr50_INT8_s | 90,20 | 89,93 | 0,289 | 0,69 | 0,060 | 4,493 | 212,6 | 421,0 | INT8 static | shufflenet_v2_x0_5 |
 | mobilenet_v3_small_distilled_INT8_static | 11,78 | 4,84 | 1,528 | 2,07 | 0,110 | 4,262 | 229,4 | 419,0 | INT8 static | mobilenet_v3_small |
 
-`max78000_eurosat_int8`: The compiled firmware uses **346 KiB of flash** and **4.73 KiB of static system SRAM**. Peak runtime RAM should be measured on the physical MAX78000FTHR during inference.
+`max78000_int8_distilled`: The compiled firmware uses **346 KiB of flash** and **4.73 KiB of static system SRAM**. Peak runtime RAM should be measured on the physical MAX78000FTHR during inference.
 
 
 ---
