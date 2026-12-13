@@ -1,0 +1,11 @@
+experiment,image,true_class,predicted_class,confidence_percent,landbird_percent,waterbird_percent,correct
+original_images,Cape_May_Warbler_0048_162915.jpg,landbird,landbird,100.00,100.00,0.00,True
+original_images,Common_Tern_0067_149540.jpg,waterbird,waterbird,100.00,0.00,100.00,True
+original_images,Slaty_Backed_Gull_0079_796020.jpg,waterbird,landbird,95.64,95.64,4.36,False
+original_images,Sooty_Albatross_0036_796387.jpg,waterbird,landbird,95.37,95.37,4.63,False
+original_images,White_Pelican_0076_96427.jpg,waterbird,waterbird,100.00,0.00,100.00,True
+only_birds,Cape_May_Warbler_4.jpeg,landbird,landbird,99.93,99.93,0.07,True
+only_birds,Common_Tern_4.jpeg,waterbird,waterbird,99.92,0.08,99.92,True
+only_birds,Slaty_Backed_Gull_5.jpeg,waterbird,landbird,95.60,95.60,4.40,False
+only_birds,Sooty_Albatross_5.jpeg,waterbird,landbird,82.87,82.87,17.13,False
+only_birds,White_Pelican_3.jpeg,waterbird,waterbird,99.99,0.01,99.99,True
