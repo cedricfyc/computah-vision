@@ -48,7 +48,6 @@ Use a Python environment with PyTorch, torchvision, Pillow, and NumPy installed.
 
 ## Data and outputs
 
-- `waterbirds_erm_resnet18_biased.pt` — provided model checkpoint.
 - `Test Images/` — customer images, bird cutouts, and replacement backgrounds.
 - `gradcam_results/` — Grad-CAM images and prediction files.
 - `quantitative_results/` — prediction scores, background-swap composites, and flip-rate CSVs.
