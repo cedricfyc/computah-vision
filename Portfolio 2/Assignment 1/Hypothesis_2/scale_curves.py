@@ -17,7 +17,6 @@ EXPERIMENTS = [
     ("with_background", "With Real Background", BASE / "results" / "exp2_with_background"),
 ]
 SCALES = [30, 50, 75, 95]
-GRAY = (124, 116, 104)
 
 WATER = next(k for k, v in CLASS_NAMES.items() if v == "waterbird")
 LAND = next(k for k, v in CLASS_NAMES.items() if v == "landbird")
@@ -35,12 +34,6 @@ def run_scale_curves() -> None:
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     model = load_model(MODEL_PATH, device)
     model.eval()
-
-    # 0% blank gray baseline
-    blank = Image.new("RGB", (448, 448), GRAY)
-    with torch.no_grad():
-        l0 = model(to_tensor(blank).unsqueeze(0).to(device))[0]
-    gray_0_diff = float(l0[WATER] - l0[LAND])
 
     rows = []
     for exp_key, _, exp_dir in EXPERIMENTS:
@@ -74,8 +67,6 @@ def run_scale_curves() -> None:
         for bird, grp in df[df["experiment"] == exp_key].groupby("bird"):
             ax.plot(grp["scale_pct"], grp["logit_diff"], marker="o", linewidth=2.4, markersize=6.5, label=bird.replace("_", " "))
         ax.axhline(0.0, color="black", linestyle="--", linewidth=1.3)
-        if exp_key == "no_background":
-            ax.axhline(gray_0_diff, color="gray", linestyle=":", linewidth=1.6, label=f"0% blank gray ({gray_0_diff:+.2f})")
         ax.set_title(f"{exp_label} (30%–95%)", fontsize=13, fontweight="bold")
         ax.set_xlabel("Bird size (% of canvas)", fontsize=11.5)
         ax.set_xticks(SCALES)
@@ -84,8 +75,8 @@ def run_scale_curves() -> None:
 
     axes[0].set_ylabel("logit(waterbird) - logit(landbird)", fontsize=11.5)
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="lower center", ncol=3, fontsize=11, frameon=True, bbox_to_anchor=(0.5, -0.02))
-    plt.tight_layout(rect=[0, 0.11, 1, 1])
+    fig.legend(handles, labels, loc="lower center", ncol=5, fontsize=10.5, frameon=True, bbox_to_anchor=(0.5, -0.02))
+    plt.tight_layout(rect=[0, 0.09, 1, 1])
     out_png = QUANT_DIR / "01_scale_comparison_curves.png"
     plt.savefig(out_png, dpi=200, bbox_inches="tight")
     plt.close()

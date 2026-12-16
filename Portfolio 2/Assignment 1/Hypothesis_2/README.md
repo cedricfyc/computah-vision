@@ -83,7 +83,7 @@ Simple top-to-bottom inference script (accepts an optional folder path argument,
 - `run_shap(recompute=False)` — Computes signed Partition **Logit-SHAP** (`blur(64,64)`, `max_evals=1500` on `logit(waterbird) - logit(landbird)`), caches `.npy` maps in `npy/`, and saves separate 2-row (`Image | Logit-SHAP`, 11 pt font) plots in `results/exp1_no_background/plots/shap/` and `results/exp2_with_background/plots/shap/`. *(Named `shap_visual.py` rather than `shap.py` so Python's `import shap` loads the installed library instead of itself.)*
 
 ### 5. `scale_curves.py` *(Quantitative Method 1 — Scale Comparison Curves)*
-- `run_scale_curves()` — Evaluates all `30%–95%` images plus the `0%` blank-gray baseline, saves `results/quantitative/scale_curves.xlsx` (`Scale_Curves_Data`), and saves `results/quantitative/01_scale_comparison_curves.png` (11 pt font).
+- `run_scale_curves()` — Evaluates all `30%–95%` images across both experiments, saves `results/quantitative/scale_curves.xlsx` (`Scale_Curves_Data`), and saves `results/quantitative/01_scale_comparison_curves.png` (11 pt font).
 
 ### 6. `shap_waterfall.py` *(Quantitative Method 2 — Region SHAP Waterfall)*
 - `run_shap_waterfall()` — Sums the saved `30%` and `95%` Logit-SHAP maps inside vs. outside the bird mask for `exp2_with_background`, saves `results/quantitative/shap_waterfall.xlsx` (`SHAP_Waterfall_Data`), and plots `results/quantitative/05_shap_waterfall_all_birds_30_vs_95.png` (11 pt font).
