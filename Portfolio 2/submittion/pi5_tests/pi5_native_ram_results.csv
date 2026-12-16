@@ -1,0 +1,3 @@
+model,batch_size,cpu_threads,forwards,baseline_mib,loading_peak_rss_mib,process_peak_rss_mib,extra_peak_rss_mib
+mobilenet_v3_small_distilled,1,4,1000,16.14,32.27,35.27,19.12
+shufflenet_v2_x0_5_distilled,1,4,1000,16.14,27.38,28.88,12.73

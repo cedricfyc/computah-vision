@@ -1,0 +1,2 @@
+evaluation,test_images,correct_predictions,top1_accuracy_percent,macro_f1_percent,loss
+MAX78000 fixed-point simulation,4050,3883,95.88,95.84,0.134

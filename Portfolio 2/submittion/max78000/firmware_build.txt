@@ -1,0 +1,114 @@
+make: Entering directory '/kaggle/working/max78000_eurosat/firmware'
+Loaded project.mk
+****************************************************************************
+* Analog Devices MSDK
+* - User Guide: https://analogdevicesinc.github.io/msdk/USERGUIDE/
+* - Get Support: https://www.analog.com/support/technical-support.html
+* - Report Issues: https://github.com/analogdevicesinc/msdk/issues
+* - Contributing: https://analogdevicesinc.github.io/msdk/CONTRIBUTING/
+****************************************************************************
+- MKDIR /kaggle/working/max78000_eurosat/firmware/build
+make[1]: Entering directory '/kaggle/working/max78000_eurosat/firmware'
+- CC cnn.c
+- MKDIR /tmp/max78000-msdk/Libraries/PeriphDrivers/bin/MAX78000/spi-v1_softfp
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SYS/pins_ai85.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SYS/sys_ai85.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/ADC/adc_me17.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/ADC/adc_reva.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/AES/aes_me17.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/AES/aes_revb.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/CAMERAIF/cameraif_ai85.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/CAMERAIF/cameraif_reva.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/CRC/crc_me17.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/CRC/crc_reva.c
+/tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/CRC/crc_reva.c: In function 'MXC_CRC_RevA_Calculate':
+/tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/CRC/crc_reva.c:503:17: warning: cast increases required alignment of target type [-Wcast-align]
+  503 |         ptr32 = (uint32_t *)(&(req->dataBuffer[head_bytes_counter]));
+      |                 ^
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/DMA/dma_me17.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/DMA/dma_reva.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/FLC/flc_common.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/FLC/flc_me17.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/FLC/flc_reva.c
+- CC main.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/GPIO/gpio_common.c
+- CC softmax.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/GPIO/gpio_ai85.c
+- CC /tmp/max78000-msdk/Libraries/Boards/MAX78000/FTHR_RevA/Source/board.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/GPIO/gpio_reva.c
+- CC /tmp/max78000-msdk/Libraries/MiscDrivers/stdio.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/I2C/i2c_me17.c
+- CC /tmp/max78000-msdk/Libraries/MiscDrivers/LED/led.c
+- CC /tmp/max78000-msdk/Libraries/MiscDrivers/PushButton/pb.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/I2C/i2c_reva.c
+- CC /tmp/max78000-msdk/Libraries/MiscDrivers/Display/tft_ili9341.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/I2S/i2s_ai85.c
+- CC /tmp/max78000-msdk/Libraries/MiscDrivers/Camera/camera.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/I2S/i2s_reva.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/ICC/icc_me17.c
+- CC /tmp/max78000-msdk/Libraries/MiscDrivers/Camera/ov7692.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/ICC/icc_reva.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/LP/lp_ai85.c
+- CC /tmp/max78000-msdk/Libraries/MiscDrivers/Camera/sccb.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/LPCMP/lpcmp_ai85.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/LPCMP/lpcmp_reva.c
+- CC /tmp/max78000-msdk/Libraries/MiscDrivers/PMIC/max20303.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/OWM/owm_me17.c
+- CC /tmp/max78000-msdk/Libraries/MiscDrivers/CODEC/max9867.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/OWM/owm_reva.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/PT/pt_ai85.c
+- CC /tmp/max78000-msdk/Libraries/MiscDrivers/SRAM/N01S830HA.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/PT/pt_reva.c
+- CC /tmp/max78000-msdk/Libraries/MiscDrivers/SRAM/fastspi.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/RTC/rtc_me17.c
+- AS /tmp/max78000-msdk/Libraries/CMSIS/Device/Maxim/MAX78000/Source/GCC/startup_max78000.S
+- CC /tmp/max78000-msdk/Libraries/CMSIS/Device/Maxim/MAX78000/Source/heap.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/RTC/rtc_reva.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/Device/Maxim/MAX78000/Source/system_max78000.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SEMA/sema_me17.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SEMA/sema_reva.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SPI/spi_me17.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SPI/spi_reva1.c
+/tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SPI/spi_reva1.c: In function 'MXC_SPI_RevA1_ReadRXFIFO':
+/tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SPI/spi_reva1.c:553:18: warning: cast increases required alignment of target type [-Wcast-align]
+  553 |                 *(uint32_t *)(&bytes[count]) = spi->fifo32;
+      |                  ^
+/tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SPI/spi_reva1.c:557:18: warning: cast increases required alignment of target type [-Wcast-align]
+  557 |                 *(uint16_t *)(&bytes[count]) = spi->fifo16[0];
+      |                  ^
+/tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SPI/spi_reva1.c: In function 'MXC_SPI_RevA1_WriteTXFIFO':
+/tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SPI/spi_reva1.c:616:32: warning: cast increases required alignment of target type [-Wcast-align]
+  616 |                 spi->fifo32 = *(uint32_t *)(&bytes[count]);
+      |                                ^
+/tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SPI/spi_reva1.c:620:35: warning: cast increases required alignment of target type [-Wcast-align]
+  620 |                 spi->fifo16[0] = ((uint16_t *)bytes)[count];
+      |                                   ^
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/TRNG/trng_ai85.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/TRNG/trng_revb.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/TMR/tmr_common.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/TMR/tmr_ai85.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/TMR/tmr_revb.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/UART/uart_ai85.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/UART/uart_common.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/UART/uart_revb.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/WDT/wdt_common.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/WDT/wdt_me17.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/WDT/wdt_revb.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/WUT/wut_ai85.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/WUT/wut_reva.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SYS/mxc_assert.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SYS/mxc_delay.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SYS/nvic_table.c
+- CC /tmp/max78000-msdk/Libraries/CMSIS/../PeriphDrivers/Source/SYS/mxc_lock.c
+- AR /tmp/max78000-msdk/Libraries/PeriphDrivers/bin/MAX78000/spi-v1_softfp/libPeriphDriver_spi-v1_softfp.a
+make[1]: Leaving directory '/kaggle/working/max78000_eurosat/firmware'
+- LD /kaggle/working/max78000_eurosat/firmware/build/max78000.elf
+Memory region         Used Size  Region Size  %age Used
+             ROM:           0 B        64 KB      0.00%
+           FLASH:        346 KB       512 KB     67.58%
+            SRAM:        4844 B     130944 B      3.70%
+          SHARED:           0 B        128 B      0.00%
+arm-none-eabi-size --format=berkeley /kaggle/working/max78000_eurosat/firmware/build/max78000.elf
+   text	   data	    bss	    dec	    hex	filename
+ 352200	   1840	   3064	 357104	  572f0	/kaggle/working/max78000_eurosat/firmware/build/max78000.elf
+make: Leaving directory '/kaggle/working/max78000_eurosat/firmware'

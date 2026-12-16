@@ -1,0 +1,5 @@
+Pruning (%),Precision,Parameters (M),Model size (MiB),Latency B=1 (ms),Throughput B=1 (img/s),"Peak RAM, VmHWM (MiB)",CPU threads,Warm-up passes,Timed passes
+40,FP32,0.302,1.38,7.956,125.57,549.1,2,5,15
+40,FP16,0.302,0.79,56.715,17.17,539.3,2,5,15
+60,FP32,0.276,1.28,7.709,129.75,548.3,2,5,15
+60,FP16,0.276,0.74,48.077,20.77,539.2,2,5,15

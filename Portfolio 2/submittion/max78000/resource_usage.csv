@@ -1,0 +1,5 @@
+resource,used,available,unit,utilisation_percent
+Firmware flash,346,512,KiB,67.6
+CNN weight memory,301760,442368,bytes,68.2
+Static system SRAM,4.73,127.88,KiB,3.7
+Compute budget at 20 FPS,36.18,50,MMAC per image,72.4
