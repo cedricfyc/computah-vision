@@ -1,0 +1,5 @@
+Pruning (%),Precision,Accuracy (%),Macro-F1 (%),Test loss,Test images,Evaluation batch size,GPU
+40,FP32,96.69,96.66,0.093808,4050,32,Tesla T4
+40,FP16,96.74,96.71,0.093009,4050,32,Tesla T4
+60,FP32,94.77,94.65,0.141359,4050,32,Tesla T4
+60,FP16,94.62,94.5,0.143064,4050,32,Tesla T4

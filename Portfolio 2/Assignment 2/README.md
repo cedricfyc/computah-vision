@@ -14,25 +14,25 @@ More details if needed can be found at: [Clanker Output](https://chatgpt.com/sha
 This table will be used to track the performance of the given compressed models. Every compressed model must be evaluated on exactly same held-out test dataset as original ResNet model. The results are ordered per accuracy in descending order.
 
 
-| ID | Accuracy (%) | Macro-F1 (%) | Parameters (M) | Model Size (MB) | FLOPs (G) | Latency B=1 (ms) | Throughput B=1 (img/s) | Peak RAM (MB) | Precision | Base Architecture |
+| ID | Accuracy (%) | Macro-F1 (%) | Parameters (M) | Model Size (MB) | FLOPs (G) | Latency B=1 (ms) | Throughput B=1 (img/s) | Estimated Peak RAM (MB) | Precision | Base Architecture |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| mobilenet_v3_small_distilled | 98,62 | 98,59 | 1,528 | 6,30 | 0,110 | 9,499 | 102,3 | 418,0 | FP32 | mobilenet_v3_small |
-| resnet18_spruned20_ft | 98,44 | 98,41 | 8,990 | 34,48 | 2,950 | 28,700 | 34,2 | 551,3 | FP32 | resnet18 |
-| resnet18 | 98,44 | 98,40 | 11,182 | 42,84 | 3,630 | 41,505 | 23,9 | 550,0 | FP32 | resnet18  |
-| shufflenet_v2_x0_5_distilled | 98,15 | 98,11 | 0,352 | 1,84 | 0,080 | 8,425 | 116,9 | 418,0 | FP32 | shufflenet_v2_x0_5 |
-| squeezenet1_1_distilled | 97,78 | 97,72 | 0,728 | 2,92 | 0,785 | 9,040 | 109,4 | 418,0 | FP32 | squeezenet1_1 |
-| shufflenet_v2_x0_5_distilled_pr20 | 96,99 | 96,91 | 0,327 | 1,48 | 0,070 | 9,325 | 102,3 | 421,0 | FP32 | shufflenet_v2_x0_5 |
-| shufflenet_v2_x0_5_distilled_pr20_FP16_s | 96,99 | 96,91 | 0,327 | 0,84 | 0,070 | 16,250 | 61,179 | 539,3 | FP16 | shufflenet_v2_x0_5 |
-| shufflenet_v2_x0_5_distilled_pr40_FP16_s | 96,74 | 96,71 | 0,302 | 0,79 | 0,060 | 17,170 | 56,715 | 539,3 | FP16 | shufflenet_v2_x0_5 |
-| shufflenet_v2_x0_5_distilled_pr50_FP16_s | 96,67 | 96,61 | 0,289 | 0,76 | 0,060 | 19,620 | 50,737 | 539,0 | FP16 | shufflenet_v2_x0_5 |
-| shufflenet_v2_x0_5_distilled_pr50 | 96,64 | 96,59 | 0,289 | 1,32 | 0,060 | 9,416 | 102,2 | 421,0 | FP32 | shufflenet_v2_x0_5 |
+| mobilenet_v3_small_distilled | 98,62 | 98,59 | 1,528 | 6,30 | 0,110 | 9,499 | 102,3 | 7,517 | FP32 | mobilenet_v3_small |
+| resnet18_spruned20_ft | 98,44 | 98,41 | 8,990 | 34,48 | 2,950 | 28,700 | 34,2 | 39,973 | FP32 | resnet18 |
+| resnet18 | 98,44 | 98,40 | 11,182 | 42,84 | 3,630 | 41,505 | 23,9 | 48,741 | FP32 | resnet18  |
+| shufflenet_v2_x0_5_distilled | 98,15 | 98,11 | 0,352 | 1,84 | 0,080 | 8,425 | 116,9 | 3,215 | FP32 | shufflenet_v2_x0_5 |
+| squeezenet1_1_distilled | 97,78 | 97,72 | 0,728 | 2,92 | 0,785 | 9,040 | 109,4 | 6,839 | FP32 | squeezenet1_1 |
+| shufflenet_v2_x0_5_distilled_pr20 | 96,99 | 96,91 | 0,327 | 1,48 | 0,070 | 9,325 | 102,3 | 3,112 | FP32 | shufflenet_v2_x0_5 |
+| shufflenet_v2_x0_5_distilled_pr20_FP16_s | 96,99 | 96,91 | 0,327 | 0,84 | 0,070 | 61,179 | 16,250 | 1,556 | FP16 | shufflenet_v2_x0_5 |
+| shufflenet_v2_x0_5_distilled_pr40_FP16_s | 96,74 | 96,71 | 0,302 | 0,79 | 0,060 | 56,715 | 17,170 | 1,507 | FP16 | shufflenet_v2_x0_5 |
+| shufflenet_v2_x0_5_distilled_pr50_FP16_s | 96,67 | 96,61 | 0,289 | 0,76 | 0,060 | 50,737 | 19,620 | 1,481 | FP16 | shufflenet_v2_x0_5 |
+| shufflenet_v2_x0_5_distilled_pr50 | 96,64 | 96,59 | 0,289 | 1,32 | 0,060 | 9,416 | 102,2 | 2,962 | FP32 | shufflenet_v2_x0_5 |
 | max78000_int8_distilled | 95,88 | 95,84 | 0,303 | 0,35 | 0,0724 | 6,247 | 155,89 | 0,401 | INT8 | ai85nascifarnet |
-| squeezenet1_1_distilled_INT8_static | 95,70 | 95,67 | 0,728 | 0,90 | 0,785 | 4,173 | 236,4 | 419,0 | INT8 static | squeezenet1_1 |
-| shufflenet_v2_x0_5_distilled_INT8_static | 95,09 | 94,97 | 0,352 | 0,76 | 0,080 | 5,305 | 181,9 | 419,0 | INT8 static | shufflenet_v2_x0_5 |
-| shufflenet_v2_x0_5_distilled_pr60_FP16_s | 94,62 | 94,50 | 0,276 | 0,74 | 0,050 | 20,770 | 48,077 | 539,2 | FP16 | shufflenet_v2_x0_5 |
-| shufflenet-v2-x0-5-distilled_pr20_INT8_s | 91,41 | 90,97 | 0,327 | 0,74 | 0,070 | 3,297 | 293,2 | 420,0 | INT8 static | shufflenet_v2_x0_5 |
-| shufflenet-v2-x0-5-distilled_pr50_INT8_s | 90,20 | 89,93 | 0,289 | 0,69 | 0,060 | 4,493 | 212,6 | 421,0 | INT8 static | shufflenet_v2_x0_5 |
-| mobilenet_v3_small_distilled_INT8_static | 11,78 | 4,84 | 1,528 | 2,07 | 0,110 | 4,262 | 229,4 | 419,0 | INT8 static | mobilenet_v3_small |
+| squeezenet1_1_distilled_INT8_static | 95,70 | 95,67 | 0,728 | 0,90 | 0,785 | 4,173 | 236,4 | 1,710 | INT8 static | squeezenet1_1 |
+| shufflenet_v2_x0_5_distilled_INT8_static | 95,09 | 94,97 | 0,352 | 0,76 | 0,080 | 5,305 | 181,9 | 0,804 | INT8 static | shufflenet_v2_x0_5 |
+| shufflenet_v2_x0_5_distilled_pr60_FP16_s | 94,62 | 94,50 | 0,276 | 0,74 | 0,050 | 48,077 | 20,770 | 1,455 | FP16 | shufflenet_v2_x0_5 |
+| shufflenet-v2-x0-5-distilled_pr20_INT8_s | 91,41 | 90,97 | 0,327 | 0,74 | 0,070 | 3,297 | 293,2 | 0,778 | INT8 static | shufflenet_v2_x0_5 |
+| shufflenet-v2-x0-5-distilled_pr50_INT8_s | 90,20 | 89,93 | 0,289 | 0,69 | 0,060 | 4,493 | 212,6 | 0,740 | INT8 static | shufflenet_v2_x0_5 |
+| mobilenet_v3_small_distilled_INT8_static | 11,78 | 4,84 | 1,528 | 2,07 | 0,110 | 4,262 | 229,4 | 1,879 | INT8 static | mobilenet_v3_small |
 
 
 ---

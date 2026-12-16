@@ -1,0 +1,2 @@
+ID,Precision,Model size (MiB),Parameters (M),Latency B=1 (ms),Throughput B=1 (img/s),"Peak RAM, VmHWM (MiB)",CPU threads,Warm-up passes,Timed passes
+C6,FP16,21.5,11.182,2808.435,0.35,526.3,2,5,15
